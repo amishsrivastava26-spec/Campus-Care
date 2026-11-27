@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Track Complaints - CampusCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <div class="navbar">
+
+        <h2>CampusCare</h2>
+
+        <div class="nav-links">
+            <a href="student_dashboard.html">Dashboard</a>
+            <a href="submit_complaint.html">Submit Complaint</a>
+            <a href="track_complaints.html">Track Complaints</a>
+            <a href="index.html">Logout</a>
+        </div>
+
+    </div>
+
+
+    <!-- Track Complaints Section -->
+
+    <div class="track-container">
+
+        <div class="track-heading">
+
+            <h1>Track Your Complaints</h1>
+
+            <p>
+                View your submitted complaints and check their current status.
+            </p>
+
+        </div>
+
+
+        <!-- Complaint Table -->
+
+        <div class="track-table">
+
+            <h2>My Complaints</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Complaint ID</th>
+                        <th>Complaint Title</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Expected Resolution</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="trackComplaintTable">
+
+                    <tr>
+                    <td colspan="6">No complaints submitted yet.</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- Status Information -->
+
+        <div class="status-info">
+
+            <h2>Understanding Complaint Status</h2>
+
+            <div class="status-item">
+
+                <h3>Pending</h3>
+
+                <p>
+                    Your complaint has been submitted and is waiting for review.
+                </p>
+
+            </div>
+
+
+            <div class="status-item">
+
+                <h3>In Progress</h3>
+
+                <p>
+                    The administration is working on your complaint.
+                </p>
+
+            </div>
+
+
+            <div class="status-item">
+
+                <h3>Resolved</h3>
+
+                <p>
+                    Your complaint has been successfully resolved.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Back Button -->
+
+        <div class="track-back">
+
+            <a href="student_dashboard.html">Back to Dashboard</a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <div class="footer">
+
+        <p>CampusCare - College Complaint Management System</p>
+
+        <p>Making Campus Better Together</p>
+
+    </div>
+
+
+    <script src="js/complaint.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard - CampusCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+
+        <h2>CampusCare Admin</h2>
+
+        <div class="nav-links">
+            <a href="admin_dashboard.html">Dashboard</a>
+            <a href="index.html">Logout</a>
+        </div>
+
+    </div>
+
+
+    <!-- Admin Dashboard -->
+    <div class="admin-container">
+
+        <!-- Welcome Section -->
+        <div class="admin-welcome">
+
+            <h1>Admin Dashboard</h1>
+
+            <p>
+                Welcome, Administrator!
+                Manage and monitor student complaints here.
+            </p>
+
+        </div>
+
+
+        <!-- Complaint Statistics -->
+        <div class="admin-statistics">
+
+            <div class="admin-card">
+
+                <h3>Total Complaints</h3>
+
+                <h1 id="adminTotal">0</h1>
+
+            </div>
+
+
+            <div class="admin-card">
+
+                <h3>Pending Complaints</h3>
+
+                <h1 id="adminPending">0</h1>
+
+            </div>
+
+
+            <div class="admin-card">
+
+                <h3>In Progress</h3>
+
+                <h1 id="adminProgress">0</h1>
+
+            </div>
+
+
+            <div class="admin-card">
+
+                <h3>Resolved Complaints</h3>
+
+                <h1 id="adminResolved">0</h1>
+
+            </div>
+
+        </div>
+
+
+        <!-- Complaint Management Section -->
+        <div class="complaint-management">
+
+            <h2>Manage Student Complaints</h2>
+
+            <p>View and update complaints submitted by students.</p>
+
+
+            <!-- Search Complaint -->
+            <div class="admin-search">
+
+                <input
+                    type="text"
+                    id="searchComplaint"
+                    placeholder="Search by complaint ID or title"
+                >
+
+            </div>
+
+
+            <!-- Filter Complaints -->
+            <div class="admin-filters">
+
+                <select id="filterCategory">
+
+                    <option value="">All Categories</option>
+                    <option value="Academics">Academics</option>
+                    <option value="Classroom Facilities">Classroom Facilities</option>
+                    <option value="Hostel">Hostel</option>
+                    <option value="Transportation">Transportation</option>
+                    <option value="Canteen">Canteen</option>
+                    <option value="Internet / Wi-Fi">Internet / Wi-Fi</option>
+                    <option value="Library">Library</option>
+                    <option value="Infrastructure">Infrastructure</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+
+                <select id="filterStatus">
+
+                    <option value="">All Statuses</option>
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Resolved">Resolved</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Complaints Table -->
+            <div class="admin-table">
+
+                <table>
+
+                    <tr>
+                        <th>Complaint ID</th>
+                        <th>Student Name</th>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Expected Resolution</th>
+                        <th>Student Feedback</th>
+                        <th>Action</th>
+                    </tr>
+
+
+                    <tbody id="complaintTable">
+
+                        <tr>
+                            <td colspan="9">
+                                No complaints available yet.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <div class="footer">
+
+        <h3>CampusCare</h3>
+
+        <p>Making College Life Better, One Complaint at a Time.</p>
+
+        <p>© 2026 CampusCare. All Rights Reserved.</p>
+
+    </div>
+
+
+    <!-- JavaScript File -->
+    <script src="js/admin.js"></script>
+
+</body>
+</html>
